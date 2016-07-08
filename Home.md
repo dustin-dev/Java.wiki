@@ -1,7 +1,7 @@
 Welcome to the Java-Code-Samples wiki!
 
 Beginning with a HelloWorld example:
-```
+```java
 class HelloWorld
 {
    public static void main(String args[])
