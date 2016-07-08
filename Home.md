@@ -75,7 +75,7 @@ class ReverseString
    }
 }
 ```
-Simple example of a java interface
+Simple example of a **java interface**:
 ```java
 interface Info {
   static final String language = "Java";  
@@ -95,3 +95,4 @@ class Simple implements Info {
   } 
 }
 ```
+Visit [this](http://stackoverflow.com/questions/2586389/when-best-to-use-an-interface-in-java) stackoverflow page for more info
