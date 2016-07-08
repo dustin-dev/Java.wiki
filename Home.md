@@ -2,7 +2,7 @@ My Java-Code-Samples
 
 ## Table of Contents
 **[Hello World Example](#helloworld)**  
-**[If/else Example](#I-/else)**   
+**[If/else Example](#if-else)**   
 **[For Loop Example](#for-loop)**   
 **[String Reverse Example](#string-reverse)**    
 **[Java Interface Example](#java-interface)**   
@@ -19,7 +19,7 @@ class HelloWorld
 }
 ```
 
-### If-else
+### If Else
 Basic **if/else** statements:
 ```java
 // If else in Java code
