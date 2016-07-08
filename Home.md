@@ -1,4 +1,4 @@
-Welcome to the Java-Code-Samples wiki!
+My Java-Code-Samples
 
 Beginning with a **HelloWorld** example:
 ```java
@@ -73,5 +73,25 @@ class ReverseString
  
       System.out.println("Reverse of entered string is: "+reverse);
    }
+}
+```
+Simple example of a java interface
+```java
+interface Info {
+  static final String language = "Java";  
+  public void display();
+}
+ 
+class Simple implements Info {
+  public static void main(String []args) {
+    Simple obj = new Simple();
+    obj.display();
+  } 
+ 
+  // Defining method declared in interface
+ 
+  public void display() {
+    System.out.println(language + " is awesome");
+  } 
 }
 ```
