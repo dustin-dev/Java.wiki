@@ -1,9 +1,13 @@
 My Java-Code-Samples
 
 ## Table of Contents
-**[Hello World Example](#helloworld)**  
+**[Hello World Example](#helloworld)**
+**[If/else Example](#if/else)** 
+**[For Loop Example](#for-loop)** 
+**[String Reverse Example](#string-reverse)** 
+**[Java Interface Example](#java-interface)** 
 
-###HelloWorld
+### HelloWorld
 Beginning with a **HelloWorld** example:
 ```java
 class HelloWorld
@@ -15,6 +19,7 @@ class HelloWorld
 }
 ```
 
+### If/else
 Basic **if/else** statements:
 ```java
 // If else in Java code
@@ -42,6 +47,7 @@ class IfElse {
 }
 ```
 
+### For Loop
 Simple **for loop** example:
 ```java
 //Java for loop program
@@ -56,6 +62,7 @@ class ForLoop {
 }
 ```
 
+### String Reverse
 Enter a **string** and **reverse** it:
 ```java
 import java.util.*;
@@ -79,6 +86,8 @@ class ReverseString
    }
 }
 ```
+
+###  Java Interface
 Simple example of a **java interface**:
 ```java
 interface Info {
