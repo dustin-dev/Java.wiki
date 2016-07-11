@@ -31,6 +31,30 @@ However, an interface is different from a class in several ways, including:
   6. An interface can extend multiple interfaces.
 
 ### jUnit
+**RESOURCES**: http://www.tutorialspoint.com/junit/junit_test_framework.htm
+
+**__What is it?__**
+JUnit is a Regression Testing Framework used by developers to implement unit testing in Java and accelerate programming speed and increase the quality of code.
+
+**Fixtures:**
+The purpose of a test fixture is to ensure that there is a well known and fixed environment in which tests are run so that results are repeatable. It includes:
+
+* setUp() method which runs before every test invocation.  
+* tearDown() method which runs after every test method.
+
+**Test Suite Example**
+```java
+import org.junit.runner.RunWith;
+import org.junit.runners.Suite;
+
+//JUnit Suite Test
+@RunWith(Suite.class)
+@Suite.SuiteClasses({ 
+   TestJunit1.class ,TestJunit2.class
+})
+public class JunitTestSuite {
+}
+```
 
 ### JPA
  **RESOURCES**: http://www.tutorialspoint.com/jpa/
