@@ -14,16 +14,17 @@ Used for research notes and purposes.
 **RESOURCES**: http://www.introprogramming.info/english-intro-csharp-book/read-online/chapter-20-object-oriented-programming-principles/#_Toc362296564
 
 **Encapsulation**
-* We will learn to hide unnecessary details in our classes and provide a clear and simple interface for working with them.  
+* Encapsulation is one of the main concepts in OOP. It is also called "information hiding". An object has to provide its users only with the essential information for manipulation, without the internal details. A Secretary using a Laptop only knows about its screen, keyboard and mouse. Everything else is hidden internally under the cover. She does not know about the inner workings of Laptop, because she doesn’t need to. 
 
 **Inheritance**
-* We will explain how class hierarchies improve code readability and enable the reuse of functionality.  
+* Inheritance is a fundamental principle of object-oriented programming. It allows a class to "inherit" (behavior or characteristics) of another, more general class. For example, a lion belongs to the biological family of cats (Felidae). All cats that have four paws, are predators and hunt their prey.
 
 **Abstraction**
-* We will learn how to work through abstractions: to deal with objects considering their important characteristics and ignore all other details.  
+* Abstraction means working with something we know how to use without knowing how it works internally. A good example is a television set. We don’t need to know the inner workings of a TV, in order to use it. All we need is a remote control with a small set of buttons (the interface of the remote) and we will be able to watch TV.  
 
 **Polymorphism**
-* We will explain how to work in the same manner with different objects, which define a specific implementation of some abstract behavior.  
+* Polymorphism allows treating objects of a derived class as objects of its base class. For example, big cats (base class) catch their prey (a method) in different ways. A Lion (derived class) sneaks on it, while a Cheetah (another derived class) simply outruns it. Polymorphism allows us to treat a cat of random size just like a big cat and command it "catch your prey", regardless of its exact size.
+  
 
 ### Java Interfaces
  **RESOURCES**: http://www.tutorialspoint.com/java/java_interfaces.htm
