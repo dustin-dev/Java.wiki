@@ -3,10 +3,10 @@ Used for research notes and purposes.
 
 ## Table of Contents
 **[Java Interfaces](#java-interfaces)**  
+**[Fundamentals of OOP](#fundamentals-of-oop)**  
 **[JUnit](#junit)**  
 **[JPA](#jpa)**   
-**[JDBC](#jdbc)**   
-**[Fundamentals of OOP](#fundamentals-of-oop)**    
+**[JDBC](#jdbc)**     
 
 ## Java
 
@@ -29,6 +29,21 @@ However, an interface is different from a class in several ways, including:
   4. An interface cannot contain instance fields. The only fields that can appear in an interface must be declared both static and final.
   5. An interface is not extended by a class; it is implemented by a class.
   6. An interface can extend multiple interfaces.
+
+### Fundamentals of OOP
+**RESOURCES**: http://www.introprogramming.info/english-intro-csharp-book/read-online/chapter-20-object-oriented-programming-principles/#_Toc362296564
+
+**Encapsulation**
+* We will learn to hide unnecessary details in our classes and provide a clear and simple interface for working with them.  
+
+**Inheritance**
+* We will explain how class hierarchies improve code readability and enable the reuse of functionality.  
+
+**Abstraction**
+* We will learn how to work through abstractions: to deal with objects considering their important characteristics and ignore all other details.  
+
+**Polymorphism**
+* We will explain how to work in the same manner with different objects, which define a specific implementation of some abstract behavior.  
 
 ### JUnit
 **RESOURCES**: http://www.tutorialspoint.com/junit/junit_test_framework.htm
@@ -77,18 +92,3 @@ JUnit classes are important classes which is used in writing and testing JUnits.
 **__What is it?__**
   * JDBC stands for **J**ava **D**ata**b**ase **C**onnectivity, which is a standard Java API for database-independent connectivity between the Java programming language and a wide range of databases.
   * Fundamentally, JDBC is a specification that provides a complete set of interfaces that allows for portable access to an underlying database.
-
-### Fundamentals of OOP
-**RESOURCES**: http://www.introprogramming.info/english-intro-csharp-book/read-online/chapter-20-object-oriented-programming-principles/#_Toc362296564
-
-**Encapsulation**
-* We will learn to hide unnecessary details in our classes and provide a clear and simple interface for working with them.  
-
-**Inheritance**
-* We will explain how class hierarchies improve code readability and enable the reuse of functionality.  
-
-**Abstraction**
-* We will learn how to work through abstractions: to deal with objects considering their important characteristics and ignore all other details.  
-
-**Polymorphism**
-* We will explain how to work in the same manner with different objects, which define a specific implementation of some abstract behavior.  
