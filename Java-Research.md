@@ -2,7 +2,7 @@
 Used for research notes and purposes.
 
 ## Table of Contents
-**[Fundamentals of OOP](#fundamentals-of-oop)** 
+**[Fundamentals of OOP](#fundamentals-of-oop)**  
 **[Java Interfaces](#java-interfaces)**   
 **[JUnit](#junit)**  
 **[JPA](#jpa)**   
