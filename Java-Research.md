@@ -80,3 +80,15 @@ JUnit classes are important classes which is used in writing and testing JUnits.
 
 ### Fundamentals of OOP
 **RESOURCES**: http://www.introprogramming.info/english-intro-csharp-book/read-online/chapter-20-object-oriented-programming-principles/#_Toc362296564
+
+**Encapsulation**
+* We will learn to hide unnecessary details in our classes and provide a clear and simple interface for working with them.  
+
+**Inheritance**
+* We will explain how class hierarchies improve code readability and enable the reuse of functionality.  
+
+**Abstraction**
+* We will learn how to work through abstractions: to deal with objects considering their important characteristics and ignore all other details.  
+
+**Polymorphism**
+* We will explain how to work in the same manner with different objects, which define a specific implementation of some abstract behavior.  
