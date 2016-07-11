@@ -3,7 +3,7 @@ Used for research notes and purposes.
 
 ## Table of Contents
 **[Java Interfaces](#java-interfaces)**  
-**[jUnit](#junit)**  
+**[JUnit](#junit)**  
 **[JPA](#jpa)**   
 **[JDBC](#jdbc)**   
 **[Fundamentals of OOP](#fundamentals-of-oop)**    
@@ -30,7 +30,7 @@ However, an interface is different from a class in several ways, including:
   5. An interface is not extended by a class; it is implemented by a class.
   6. An interface can extend multiple interfaces.
 
-### jUnit
+### JUnit
 **RESOURCES**: http://www.tutorialspoint.com/junit/junit_test_framework.htm
 
 **__What is it?__**
@@ -56,8 +56,8 @@ public class JunitTestSuite {
 }
 ```
 
-**jUnit Classes**
-jUnit classes are important classes which is used in writing and testing JUnits. Some of the important classes are:
+**JUnit Classes**
+JUnit classes are important classes which is used in writing and testing JUnits. Some of the important classes are:
 
 * Assert which contain a set of assert methods.  
 * TestCase which contain a test case defines the fixture to run multiple tests.  
