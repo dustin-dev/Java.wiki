@@ -5,7 +5,7 @@ Used for informational purposes involving the JUnit testing framework.
 **[Fundamentals of JUnit](#fundamentals-of-junit)**  
 **[Code Samples](#code-samples)**  
 
-## Fundamentals of JUnit
+### Fundamentals of JUnit
 **RESOURCES**:  
 http://programmers.stackexchange.com/questions/750/what-should-you-test-with-unit-tests  
 http://junit.org/junit4/faq.html#atests_1  
@@ -16,6 +16,6 @@ http://junit.org/junit4/faq.html#atests_1
  3. Whenever you find a bug, write a test case to cover it before fixing it.  
  4. Add edge-case tests to less critical code whenever someone has time to kill.  
 
-## Code Samples
+### Code Samples
 
 
